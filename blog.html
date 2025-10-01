@@ -6,43 +6,66 @@
 </head>
 <body>
 
-<table width="100%" border="0" cellpadding="10" cellspacing="0">
-    <tr>
-        <!-- Header -->
-        <td colspan="2" id="header">
-            <h1>~*~ Jules' Blog ~*~</h1>
-        </td>
-    </tr>
-    <tr>
-        <!-- Navigation -->
-        <td width="15%" id="nav">
-            <b>Navigation</b><br>
-            <a href="/">Home</a><br>
-            <a href="blog.html">Blog</a><br>
-            <a href="/#projects">Projects</a><br>
-            <a href="/#about">About</a><br>
-        </td>
+<div id="container">
+    <div id="header">
+        <h1>Jules' Portfolio</h1>
+    </div>
 
-        <!-- Main Content -->
-        <td width="85%" id="main">
-            <h2>My Awesome Blog Posts!</h2>
-            <ul>
-                <li>
+    <div id="content-wrapper">
+        <div id="left-sidebar">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Navigation</div>
+                </div>
+                <div class="window-body">
+                    <ul>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="/">Home</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#projects">Projects</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="main-content">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Blog Posts</div>
+                </div>
+                <div class="window-body">
                     <h3><a href="post1.html">My First Post!</a></h3>
-                    <p><em>Posted on: 2025-10-01</em></p>
-                    <p>A sneak peek of my very first post...</p>
-                </li>
-            </ul>
-        </td>
-    </tr>
-    <tr>
-        <!-- Footer -->
-        <td colspan="2" id="footer">
-            <p>Visitors: 12345 (placeholder)</p>
-            <p>&copy; 2025 Jules. All Wrongs Reserved.</p>
-        </td>
-    </tr>
-</table>
+                    <p><em>October 1, 2025</em></p>
+                    <p>This is my very first post on my new blog! Check it out.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="right-sidebar">
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Updates</div>
+                </div>
+                <div class="window-body">
+                    <p><b>10/01/25:</b> Site created!</p>
+                </div>
+            </div>
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Buttons</div>
+                </div>
+                <div class="window-body">
+                    <img src="button1.png" alt="Made with Pride button">
+                    <img src="button2.png" alt="Made for Neocities button">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>&copy; 2025 Jules</p>
+    </div>
+</div>
 
 </body>
 </html>

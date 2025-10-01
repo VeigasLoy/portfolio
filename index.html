@@ -1,66 +1,87 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Jules' Portfolio</title>
+    <title>Jules' Pretty Portfolio</title>
     <link href="style.css" rel="stylesheet" type="text/css" media="all">
 </head>
 <body>
 
-<table width="100%" border="0" cellpadding="10" cellspacing="0">
-    <tr>
-        <!-- Header -->
-        <td colspan="2" id="header">
-            <h1>~*~ Jules' Portfolio ~*~</h1>
-        </td>
-    </tr>
-    <tr>
-        <!-- Navigation -->
-        <td width="15%" id="nav">
-            <b>Navigation</b><br>
-            <a href="/">Home</a><br>
-            <a href="blog.html">Blog</a><br>
-            <a href="#projects">Projects</a><br>
-            <a href="#about">About</a><br>
-        </td>
+<div id="container">
+    <div id="header">
+        <h1>Jules' Portfolio</h1>
+    </div>
 
-        <!-- Main Content -->
-        <td width="85%" id="main">
-            <h2>Welcome to my awesome site!</h2>
-            <p>
-                This is my personal portfolio, inspired by the web of the old days. Thanks for visiting!
-            </p>
-
-            <div id="about">
-                <h3>About Me</h3>
-                <p>
-                    I'm Jules, a software engineer who loves the creativity and freedom of the early web.
-                </p>
+    <div id="content-wrapper">
+        <div id="left-sidebar">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Navigation</div>
+                </div>
+                <div class="window-body">
+                    <ul>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="/">Home</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="#projects">Projects</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="#about">About</a></li>
+                    </ul>
+                </div>
             </div>
+        </div>
 
-            <div id="projects">
-                <h3>My Cool Projects</h3>
-                <p>
-                    <img src="construction.gif" alt="Under Construction">
-                    <br>
-                    Coming soon... stay tuned!
-                </p>
+        <div id="main-content">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Welcome!</div>
+                </div>
+                <div class="window-body">
+                    <img src="welcome.gif" alt="I love my computer GIF" style="float: left; margin-right: 15px;">
+                    <p>Hello and welcome to my pretty portfolio!</p>
+                    <p>This site is a space for my projects and thoughts, inspired by the cute and polished side of the web.</p>
+                </div>
             </div>
+            <div class="window" id="about">
+                <div class="title-bar">
+                    <div class="title-bar-text">About Me</div>
+                </div>
+                <div class="window-body">
+                    <p>I'm Jules, a software engineer who loves creating cute and functional things for the web.</p>
+                </div>
+            </div>
+            <div class="window" id="projects">
+                <div class="title-bar">
+                    <div class="title-bar-text">Projects</div>
+                </div>
+                <div class="window-body">
+                    <p>Coming soon!</p>
+                </div>
+            </div>
+        </div>
 
-            <hr>
+        <div id="right-sidebar">
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Updates</div>
+                </div>
+                <div class="window-body">
+                    <p><b>10/01/25:</b> Site created!</p>
+                </div>
+            </div>
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Buttons</div>
+                </div>
+                <div class="window-body">
+                    <img src="button1.png" alt="Made with Pride button">
+                    <img src="button2.png" alt="Made for Neocities button">
+                </div>
+            </div>
+        </div>
+    </div>
 
-            <h3>Guestbook</h3>
-            <p>Sign my guestbook! (Coming Soon)</p>
-
-        </td>
-    </tr>
-    <tr>
-        <!-- Footer -->
-        <td colspan="2" id="footer">
-            <p>Visitors: 12345 (placeholder)</p>
-            <p>&copy; 2025 Jules. All Wrongs Reserved.</p>
-        </td>
-    </tr>
-</table>
+    <div id="footer">
+        <p>&copy; 2025 Jules</p>
+    </div>
+</div>
 
 </body>
 </html>

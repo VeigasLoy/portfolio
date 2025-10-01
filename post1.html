@@ -6,43 +6,66 @@
 </head>
 <body>
 
-<table width="100%" border="0" cellpadding="10" cellspacing="0">
-    <tr>
-        <!-- Header -->
-        <td colspan="2" id="header">
-            <h1>~*~ My First Post! ~*~</h1>
-        </td>
-    </tr>
-    <tr>
-        <!-- Navigation -->
-        <td width="15%" id="nav">
-            <b>Navigation</b><br>
-            <a href="/">Home</a><br>
-            <a href="blog.html">Blog</a><br>
-            <a href="/#projects">Projects</a><br>
-            <a href="/#about">About</a><br>
-        </td>
+<div id="container">
+    <div id="header">
+        <h1>Jules' Portfolio</h1>
+    </div>
 
-        <!-- Main Content -->
-        <td width="85%" id="main">
-            <h2>My First Post!</h2>
-            <p><em>Posted on: 2025-10-01</em></p>
-            <p>
-                Welcome to my new blog! I'm so excited to share my thoughts with the world.
-            </p>
-            <p>
-                This is just a test post for now, but I'll be writing more soon. Stay tuned for more awesome content!
-            </p>
-        </td>
-    </tr>
-    <tr>
-        <!-- Footer -->
-        <td colspan="2" id="footer">
-            <p>Visitors: 12345 (placeholder)</p>
-            <p>&copy; 2025 Jules. All Wrongs Reserved.</p>
-        </td>
-    </tr>
-</table>
+    <div id="content-wrapper">
+        <div id="left-sidebar">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Navigation</div>
+                </div>
+                <div class="window-body">
+                    <ul>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="/">Home</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#projects">Projects</a></li>
+                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="main-content">
+            <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">My First Post!</div>
+                </div>
+                <div class="window-body">
+                    <p><em>October 1, 2025</em></p>
+                    <p>This is the full content of my first blog post. I'm so excited to be starting this blog and sharing my journey with you all.</p>
+                    <p>I'll be writing about web development, design, and anything else that inspires me. I hope you'll follow along!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="right-sidebar">
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Updates</div>
+                </div>
+                <div class="window-body">
+                    <p><b>10/01/25:</b> Site created!</p>
+                </div>
+            </div>
+             <div class="window">
+                <div class="title-bar">
+                    <div class="title-bar-text">Buttons</div>
+                </div>
+                <div class="window-body">
+                    <img src="button1.png" alt="Made with Pride button">
+                    <img src="button2.png" alt="Made for Neocities button">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>&copy; 2025 Jules</p>
+    </div>
+</div>
 
 </body>
 </html>
