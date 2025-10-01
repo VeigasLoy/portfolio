@@ -1,0 +1,60 @@
+body {
+    background-image: url('background.gif');
+    font-family: 'MS Sans Serif', 'Geneva', 'Verdana', sans-serif;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+a {
+    color: #00ff00;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #ff00ff;
+}
+
+#header {
+    background-color: #000080;
+    border: 3px solid #c0c0c0;
+    text-align: center;
+}
+
+#header h1 {
+    font-family: 'Comic Sans MS', cursive;
+    color: #ffff00;
+    font-size: 36px;
+    text-shadow: 2px 2px #ff0000;
+}
+
+#nav {
+    background-color: #800080;
+    border: 3px solid #c0c0c0;
+    padding: 10px;
+    vertical-align: top;
+}
+
+#nav b {
+    font-size: 20px;
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+#main {
+    background-color: #000000;
+    border: 3px solid #c0c0c0;
+    padding: 20px;
+    vertical-align: top;
+}
+
+#main h2, #main h3 {
+    color: #ff00ff;
+    font-family: 'Arial Black', sans-serif;
+}
+
+#footer {
+    background-color: #000080;
+    border: 3px solid #c0c0c0;
+    text-align: center;
+    font-size: 12px;
+}
