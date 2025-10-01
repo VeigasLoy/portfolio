@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Jules' Pretty Portfolio</title>
+    <title>Jules' Portfolio</title>
     <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <div id="container">
     <div id="header">
         <h1>Jules' Portfolio</h1>
+        <p>Software Engineer | Creative Developer</p>
     </div>
 
     <div id="content-wrapper">
@@ -19,32 +21,23 @@
                 </div>
                 <div class="window-body">
                     <ul>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="/">Home</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="#projects">Projects</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="#about">About</a></li>
+                        <li><img src="home.gif" alt="Home Icon" class="nav-icon"> <a href="/">Home</a></li>
+                        <li><img src="blog.gif" alt="Blog Icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
+                        <li><img src="projects.gif" alt="Projects Icon" class="nav-icon"> <a href="#projects">Projects</a></li>
+                        <li><img src="about.gif" alt="About Icon" class="nav-icon"> <a href="#about">About</a></li>
                     </ul>
                 </div>
             </div>
         </div>
 
         <div id="main-content">
-            <div class="window">
-                <div class="title-bar">
-                    <div class="title-bar-text">Welcome!</div>
-                </div>
-                <div class="window-body">
-                    <img src="welcome.gif" alt="I love my computer GIF" style="float: left; margin-right: 15px;">
-                    <p>Hello and welcome to my pretty portfolio!</p>
-                    <p>This site is a space for my projects and thoughts, inspired by the cute and polished side of the web.</p>
-                </div>
-            </div>
             <div class="window" id="about">
                 <div class="title-bar">
                     <div class="title-bar-text">About Me</div>
                 </div>
                 <div class="window-body">
-                    <p>I'm Jules, a software engineer who loves creating cute and functional things for the web.</p>
+                    <img src="welcome.gif" alt="I love my computer GIF" style="float: right; margin-left: 15px;">
+                    <p>I'm Jules, a software engineer with a passion for creating beautiful and functional web experiences. I love blending clean, professional design with a touch of indie creativity.</p>
                 </div>
             </div>
             <div class="window" id="projects">
@@ -52,18 +45,34 @@
                     <div class="title-bar-text">Projects</div>
                 </div>
                 <div class="window-body">
-                    <p>Coming soon!</p>
+                    <div class="project">
+                        <h3>Project One</h3>
+                        <p>A brief description of my first project, highlighting the technologies used and my role in its development.</p>
+                    </div>
+                    <div class="project">
+                        <h3>Project Two</h3>
+                        <p>A brief description of my second project, highlighting the technologies used and my role in its development.</p>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div id="right-sidebar">
-             <div class="window">
+            <div class="window" id="music-player">
                 <div class="title-bar">
-                    <div class="title-bar-text">Updates</div>
+                    <div class="title-bar-text">Radio</div>
                 </div>
                 <div class="window-body">
-                    <p><b>10/01/25:</b> Site created!</p>
+                    <div id="player-skin">
+                        <div id="track-info">
+                            <p id="track-title">Now Playing...</p>
+                        </div>
+                        <div id="controls">
+                            <button id="prev-btn">|&lt;</button>
+                            <button id="play-btn">&gt;</button>
+                            <button id="next-btn">&gt;|</button>
+                        </div>
+                    </div>
                 </div>
             </div>
              <div class="window">
@@ -79,9 +88,12 @@
     </div>
 
     <div id="footer">
-        <p>&copy; 2025 Jules</p>
+        <p>&copy; 2025 Jules. All rights reserved.</p>
     </div>
 </div>
+
+<audio id="audio-player" src=""></audio>
+<script src="script.js"></script>
 
 </body>
 </html>

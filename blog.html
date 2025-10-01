@@ -3,12 +3,14 @@
 <head>
     <title>Jules' Blog</title>
     <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <div id="container">
     <div id="header">
         <h1>Jules' Portfolio</h1>
+        <p>Software Engineer | Creative Developer</p>
     </div>
 
     <div id="content-wrapper">
@@ -19,37 +21,48 @@
                 </div>
                 <div class="window-body">
                     <ul>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="/">Home</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#projects">Projects</a></li>
-                        <li><img src="icon.gif" alt="icon" class="nav-icon"> <a href="index.html#about">About</a></li>
+                        <li><img src="home.gif" alt="Home Icon" class="nav-icon"> <a href="/">Home</a></li>
+                        <li><img src="blog.gif" alt="Blog Icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
+                        <li><img src="projects.gif" alt="Projects Icon" class="nav-icon"> <a href="index.html#projects">Projects</a></li>
+                        <li><img src="about.gif" alt="About Icon" class="nav-icon"> <a href="index.html#about">About</a></li>
                     </ul>
+                </div>
+            </div>
+            <div class="window" id="music-player">
+                <div class="title-bar">
+                    <div class="title-bar-text">Radio</div>
+                </div>
+                <div class="window-body">
+                    <div id="player-skin">
+                        <div id="track-info">
+                            <p id="track-title">Now Playing...</p>
+                        </div>
+                        <div id="controls">
+                            <button id="prev-btn">|&lt;</button>
+                            <button id="play-btn">&gt;</button>
+                            <button id="next-btn">&gt;|</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div id="main-content">
-            <div class="window">
+            <div class="window" id="blog-posts">
                 <div class="title-bar">
-                    <div class="title-bar-text">Blog Posts</div>
+                    <div class="title-bar-text">Blog</div>
                 </div>
                 <div class="window-body">
-                    <h3><a href="post1.html">My First Post!</a></h3>
-                    <p><em>October 1, 2025</em></p>
-                    <p>This is my very first post on my new blog! Check it out.</p>
+                    <div class="post-preview">
+                        <h3><a href="post1.html">My First Post</a></h3>
+                        <p class="post-date">October 1, 2025</p>
+                        <p>A preview of my first blog post...</p>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div id="right-sidebar">
-             <div class="window">
-                <div class="title-bar">
-                    <div class="title-bar-text">Updates</div>
-                </div>
-                <div class="window-body">
-                    <p><b>10/01/25:</b> Site created!</p>
-                </div>
-            </div>
              <div class="window">
                 <div class="title-bar">
                     <div class="title-bar-text">Buttons</div>
@@ -63,9 +76,12 @@
     </div>
 
     <div id="footer">
-        <p>&copy; 2025 Jules</p>
+        <p>&copy; 2025 Jules. All rights reserved.</p>
     </div>
 </div>
+
+<audio id="audio-player" src=""></audio>
+<script src="script.js"></script>
 
 </body>
 </html>
