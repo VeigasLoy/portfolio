@@ -1,99 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Jules' Portfolio</title>
-    <link href="style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <title>Pixel Game</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #000;
+        }
+    </style>
 </head>
 <body>
-
-<div id="container">
-    <div id="header">
-        <h1>Jules' Portfolio</h1>
-        <p>Software Engineer | Creative Developer</p>
-    </div>
-
-    <div id="content-wrapper">
-        <div id="left-sidebar">
-            <div class="window">
-                <div class="title-bar">
-                    <div class="title-bar-text">Navigation</div>
-                </div>
-                <div class="window-body">
-                    <ul>
-                        <li><img src="home.gif" alt="Home Icon" class="nav-icon"> <a href="/">Home</a></li>
-                        <li><img src="blog.gif" alt="Blog Icon" class="nav-icon"> <a href="blog.html">Blog</a></li>
-                        <li><img src="projects.gif" alt="Projects Icon" class="nav-icon"> <a href="#projects">Projects</a></li>
-                        <li><img src="about.gif" alt="About Icon" class="nav-icon"> <a href="#about">About</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="main-content">
-            <div class="window" id="about">
-                <div class="title-bar">
-                    <div class="title-bar-text">About Me</div>
-                </div>
-                <div class="window-body">
-                    <img src="welcome.gif" alt="I love my computer GIF" style="float: right; margin-left: 15px;">
-                    <p>I'm Jules, a software engineer with a passion for creating beautiful and functional web experiences. I love blending clean, professional design with a touch of indie creativity.</p>
-                </div>
-            </div>
-            <div class="window" id="projects">
-                <div class="title-bar">
-                    <div class="title-bar-text">Projects</div>
-                </div>
-                <div class="window-body">
-                    <div class="project">
-                        <h3>Project One</h3>
-                        <p>A brief description of my first project, highlighting the technologies used and my role in its development.</p>
-                    </div>
-                    <div class="project">
-                        <h3>Project Two</h3>
-                        <p>A brief description of my second project, highlighting the technologies used and my role in its development.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="right-sidebar">
-            <div class="window" id="music-player">
-                <div class="title-bar">
-                    <div class="title-bar-text">Radio</div>
-                </div>
-                <div class="window-body">
-                    <div id="player-skin">
-                        <div id="track-info">
-                            <p id="track-title">Now Playing...</p>
-                        </div>
-                        <div id="controls">
-                            <button id="prev-btn">|&lt;</button>
-                            <button id="play-btn">&gt;</button>
-                            <button id="next-btn">&gt;|</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-             <div class="window">
-                <div class="title-bar">
-                    <div class="title-bar-text">Buttons</div>
-                </div>
-                <div class="window-body">
-                    <img src="button1.png" alt="Made with Pride button">
-                    <img src="button2.png" alt="Made for Neocities button">
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div id="footer">
-        <p>&copy; 2025 Jules. All rights reserved.</p>
-    </div>
-</div>
-
-<audio id="audio-player" src=""></audio>
-<script src="script.js"></script>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.2.4/pixi.min.js"></script>
+    <script src="game.js"></script>
 </body>
 </html>
