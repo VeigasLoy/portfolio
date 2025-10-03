@@ -142,19 +142,19 @@ PIXI.Assets.load(assets).then(() => {
         const newY = player.y + dy * speed;
 
         // Collision detection
-        const playerTileX = Math.floor(newX / TILE_SIZE);
-        const playerTileY = Math.floor(newY / TILE_SIZE);
+        const nextTileX = Math.floor(newX / TILE_SIZE);
+        const nextTileY = Math.floor(newY / TILE_SIZE);
 
-        if (map[playerTileY] && map[playerTileY][playerTileX] === 0) {
+        if (map[nextTileY] && map[nextTileY][nextTileX] === 0) {
             player.x = newX;
             player.y = newY;
         }
 
 // Interactivity check
-const playerTileX = Math.floor(player.x / TILE_SIZE);
-const playerTileY = Math.floor(player.y / TILE_SIZE);
-let facingTileX = playerTileX;
-let facingTileY = playerTileY;
+const currentTileX = Math.floor(player.x / TILE_SIZE);
+const currentTileY = Math.floor(player.y / TILE_SIZE);
+let facingTileX = currentTileX;
+let facingTileY = currentTileY;
 
 if (player.texture === textures[0]) facingTileY++; // Down
 if (player.texture === textures[1]) facingTileY--; // Up
